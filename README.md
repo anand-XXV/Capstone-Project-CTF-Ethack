@@ -6,3 +6,8 @@
 | Sean Arthur Tamajaya | 5027251050|
 | I Made Gyanendra Anand Wisnawa | 5027251072 |
 | Mahrinza Redouane Zakariyah | 5027251074 |
+
+
+### Certificate and Leaderboard
+
+(nanti masukin gambarnya disini)
