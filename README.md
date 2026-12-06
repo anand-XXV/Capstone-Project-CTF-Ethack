@@ -10,4 +10,4 @@
 
 ### Certificate and Leaderboard
 
-(nanti masukin gambarnya disini)
+![alt text](/leaderboard/leaderboardCIF.png)
