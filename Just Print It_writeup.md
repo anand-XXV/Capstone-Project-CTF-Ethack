@@ -33,7 +33,7 @@ Blok code tersebut berfungsi untuk memaksa parser atau renderer sisi server/klie
 
 ![alt text](/assets/strukinjected.png)
 
-Di dalam struknya sekarang terlihat beberapa tampilan baru yang memiliki tampilan `X` di bagian paling atas dengan warna teksnya biru, ini dikarenakan pada blok code `<style>` mengambil `href` dari file lokalnya dengan tampilan `X`. Sekarang, untuk mendapatkan flagnya, tool yang kita gunakan adalah `pdfdetach`. Tool ini digunakan untuk menampilkan file bawaan dari file .pdf receiptnya dan mengambil (download) file bawaannya. Sebagai contoh, command yang dilakukan untuk mendapatkan flag pada soal ini yaitu
+Di dalam struknya sekarang terlihat beberapa tampilan baru yang memiliki tampilan `X` di bagian paling atas dengan warna teksnya biru, ini dikarenakan pada blok code `<style>` mengambil `href` dari file lokal servernya dengan tampilan `X`. Sekarang, untuk mendapatkan flagnya, tool yang kita gunakan adalah `pdfdetach`. Tool ini digunakan untuk menampilkan file bawaan dari file .pdf receiptnya dan mengambil (download) file bawaannya. Sebagai contoh, command yang dilakukan untuk mendapatkan flag pada soal ini yaitu
 
 ```
 pdfdetach -list receipt.pdf
