@@ -10,5 +10,11 @@
 
 ### Certificate and Leaderboard
 
-Leaderboard CTF Capture ITS Flag
+Leaderboard CIF (Capture ITS Flag)
 ![alt text](/leaderboard/leaderboardCIF.png)
+
+Leaderboard bi0s CTF
+![alt text](/leaderboard/bi0sCTF.png)
+
+CIF (Capture ITS Flag) Certificates
+(TBA)
