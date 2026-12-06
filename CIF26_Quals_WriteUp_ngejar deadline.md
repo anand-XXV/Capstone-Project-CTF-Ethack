@@ -1,4 +1,5 @@
-# Soal 1: Just Print It, web, CIF(26){ca5HieR_7HoU6Ht_css_Was_5aFe_turNs_oU7_1t_r34d5_f146}
+# Soal 1: Just Print It Kategori Web
+# Flag: CIF(26){ca5HieR_7HoU6Ht_css_Was_5aFe_turNs_oU7_1t_r34d5_f146}
 
 ## Analisis
 Soal ini membuka tautan web yang merupakan platform grosir online dimana ada katalog produk yang bisa dimasukan ke dalam keranjang struk yang bisa di print dalam format pdf. Menariknya, sebelum struk pesanan di print, `receipt.css` dari struknya bisa di modifikasi dengan kotak input dibawahnya. `receipt.css` ini bisa di modifikasi sesuai dengan ketentuan dari webnya di tombol kiri atas (Docs). Tetapi, kemampuan untuk mengubah file `receipt.css` ini membuka vulnerabilitas yang besar untuk di eksploitasi.
